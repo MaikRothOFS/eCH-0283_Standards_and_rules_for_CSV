@@ -1,0 +1,51 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "@language": "en"
+    }
+  ],
+  "url": "CSV Example Metacatalog.csv",
+  "dc:title": "Example CSV data",
+  "dc:description": "An example of a CSV, resembling a catalog of data sets",
+  "dcat:keyword": ["CSV", "metadata", "example"],
+  "dc:publisher": {
+    "schema:name": "City of Winterthur",
+    "schema:url": {
+      "@id": "https://www.stadt.winterthur.ch/"
+    }
+  },
+  "dc:license": {
+    "@id": "http://opendefinition.org/licenses/cc-by/"
+  },
+  "dc:modified": {
+    "@value": "2026-11-23",
+    "@type": "xsd:date"
+  },
+  "dialect": {
+    "header": true,
+    "headerRowCount": 1,
+    "delimiter": ",",
+    "quoteChar": "\"",
+    "doubleQuote": true
+  },
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "year",
+        "titles": "Year",
+        "dc:description": "Year of the observation (Dec 31)",
+        "lang": "en",
+        "datatype": "integer",
+        "required": true
+      },
+      {
+        "name": "residents",
+        "titles": "Residents",
+        "dc:description": "Number of residents (melderechtlich)",
+        "datatype": "integer",
+        "required": true
+      }
+    ]
+  }
+}
